@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Family Card Arcade</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="btn-back" class="icon-btn hidden" aria-label="Back">←</button>
+        <div class="brand-lockup">
+          <span class="brand-badge">♠</span>
+          <div>
+            <h1 id="topbar-title" class="brand-title">Family Card Arcade</h1>
+            <p id="topbar-sub" class="brand-sub">Pass &amp; Play • Hotspot Live</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-scores" class="pill-btn hidden" type="button">📊 Scores</button>
+        <button id="btn-rules" class="pill-btn hidden" type="button">📖 Rules</button>
+        <button id="btn-mute" class="icon-btn" type="button" aria-label="Toggle Sound">🔊</button>
+        <button id="btn-settings" class="icon-btn" type="button" aria-label="Settings">⚙️</button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View -->
+    <main id="screen-root" class="screen-root"></main>
+  </div>
+
+  <!-- Confetti Layer -->
+  <canvas id="confetti-canvas" class="confetti-canvas hidden"></canvas>
+
+  <!-- Native Modals -->
+  <dialog id="modal-settings" class="arcade-dialog" aria-labelledby="settings-title">
+    <div class="dialog-head">
+      <h1 id="settings-title">Table &amp; Card Settings</h1>
+      <button type="button" class="icon-btn dialog-close" data-close-dialog="modal-settings" aria-label="Close">✕</button>
+    </div>
+    <div class="dialog-body" id="settings-body"></div>
+  </dialog>
+
+  <dialog id="modal-rules" class="arcade-dialog" aria-labelledby="rules-title">
+    <div class="dialog-head">
+      <h1 id="rules-title">Game Rules</h1>
+      <button type="button" class="icon-btn dialog-close" data-close-dialog="modal-rules" aria-label="Close">✕</button>
+    </div>
+    <div class="dialog-body" id="rules-body"></div>
+  </dialog>
+
+  <dialog id="modal-scores" class="arcade-dialog" aria-labelledby="scores-title">
+    <div class="dialog-head">
+      <h1 id="scores-title">Points Table</h1>
+      <button type="button" class="icon-btn dialog-close" data-close-dialog="modal-scores" aria-label="Close">✕</button>
+    </div>
+    <div class="dialog-body" id="scores-body"></div>
+  </dialog>
+
+  <dialog id="modal-picker" class="arcade-dialog" aria-labelledby="picker-title">
+    <div class="dialog-head">
+      <h1 id="picker-title">Choose Option</h1>
+    </div>
+    <div class="dialog-body" id="picker-body"></div>
+  </dialog>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/sfx.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/engines/common.js"></script>
+  <script src="js/engines/uno.js"></script>
+  <script src="js/engines/judgement.js"></script>
+  <script src="js/engines/mendicot.js"></script>
+  <script src="js/engines/rummy.js"></script>
+  <script src="js/engines/saat_do.js"></script>
+  <script src="js/net.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

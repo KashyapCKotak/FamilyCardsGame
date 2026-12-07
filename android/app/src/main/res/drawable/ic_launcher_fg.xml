@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back card (crimson UNO-inspired tilted left) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-12">
+        <path
+            android:fillColor="#E52521"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:pathData="M34,26 L66,26 Q71,26 71,31 L71,75 Q71,80 66,80 L34,80 Q29,80 29,75 L29,31 Q29,26 34,26 Z" />
+    </group>
+    <!-- Front card (ivory Ace) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="8">
+        <path
+            android:fillColor="#FFFDF7"
+            android:strokeColor="#F4C542"
+            android:strokeWidth="2.5"
+            android:pathData="M39,26 L71,26 Q76,26 76,31 L76,75 Q76,80 71,80 L39,80 Q34,80 34,75 L34,31 Q34,26 39,26 Z" />
+        <!-- Spade emblem in center -->
+        <path
+            android:fillColor="#1A1D24"
+            android:pathData="M55,41 C55,41 44,50 44,56 C44,60 47,62 50,62 C52,62 53.5,61 54.2,60 L52,66 L58,66 L55.8,60 C56.5,61 58,62 60,62 C63,62 66,60 66,56 C66,50 55,41 55,41 Z" />
+    </group>
+</vector>
